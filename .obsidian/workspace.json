@@ -4,21 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "5f74ad2c326529a5",
+        "id": "9f72dbbbeb727232",
         "type": "tabs",
         "children": [
           {
-            "id": "26a248b1e8e8fbed",
+            "id": "d2d0b79581831cb5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "00 - Start Here.md",
-                "mode": "source",
-                "source": false
+                "file": "Bible Hub.base",
+                "viewName": "Bible"
               },
-              "icon": "lucide-file",
-              "title": "00 - Start Here"
+              "icon": "lucide-layout-grid",
+              "title": "Bible Hub"
             }
           }
         ]
@@ -87,7 +86,7 @@
       {
         "id": "b4ebc6f8160f47d2",
         "type": "tabs",
-        "dimension": 72.26950354609929,
+        "dimension": 51.42857142857142,
         "children": [
           {
             "id": "3e0d70f2ca6aff90",
@@ -104,7 +103,7 @@
       {
         "id": "8f3f2714aaae37d3",
         "type": "tabs",
-        "dimension": 27.73049645390071,
+        "dimension": 48.57142857142858,
         "children": [
           {
             "id": "32c5f34d095180be",
@@ -112,7 +111,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "00 - Start Here.md",
+                "file": "Bible Hub.base",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -140,14 +139,15 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of 00 - Start Here"
+              "title": "Graph of Bible Hub"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -157,13 +157,17 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "32c5f34d095180be",
+  "active": "d2d0b79581831cb5",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Bible Hub.base",
+    "Vault Tour.canvas",
+    "00 - Bible/01 Old Testament/01 - Genesis/Genesis 30.md",
     "00 - Start Here.md",
+    "Untitled.md",
     "2026-01-15.md",
     "00 - Bible/01 Old Testament/35 - Habakkuk/Habakkuk 3.md",
     "00 - Bible/01 Old Testament/35 - Habakkuk/Habakkuk 2.md",
@@ -189,14 +193,11 @@
     "00 - Bible/02 New Testament/27 - Revelation/Revelation 4.md",
     "00 - Bible/02 New Testament/27 - Revelation/Revelation 3.md",
     "00 - Bible/02 New Testament/27 - Revelation/Revelation 22.md",
-    "00 - Bible/02 New Testament/27 - Revelation/Revelation 20.md",
-    "00 - Bible/02 New Testament/27 - Revelation/Revelation 21.md",
     "00 - Bible/02 New Testament/14 - 2 Thessalonians",
     "00 - Bible/02 New Testament/27 - Revelation",
     "00 - Bible/02 New Testament/26 - Jude",
     "00 - Bible/02 New Testament/25 - 3 John",
     "00 - Bible/02 New Testament/24 - 2 John",
-    "00 - Bible/02 New Testament/22 - 2 Peter",
-    "00 - Bible/02 New Testament/23 - 1 John"
+    "00 - Bible/02 New Testament/22 - 2 Peter"
   ]
 }
