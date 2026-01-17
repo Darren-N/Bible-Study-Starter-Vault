@@ -1,5 +1,13 @@
 [
   "calendar",
   "obsidian-minimal-settings",
-  "templater-obsidian"
+  "templater-obsidian",
+  "editing-toolbar",
+  "homepage",
+  "notebook-navigator",
+  "periodic-notes",
+  "buttons",
+  "pdf-plus",
+  "obsidian-style-settings",
+  "omnisearch"
 ]

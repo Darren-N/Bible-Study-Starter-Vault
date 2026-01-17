@@ -9,3 +9,14 @@ views:
       property: file.folder
       direction: ASC
     cardSize: 190
+  - type: list
+    name: Bible Compact
+    filters:
+      and:
+        - file.path.startsWith("00 - Bible")
+        - '!file.name.startsWith("00")'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    cardSize: 190
+    markers: none

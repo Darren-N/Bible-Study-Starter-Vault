@@ -1,6 +1,6 @@
 ##### Cornelius Sends a Delegation 
 
-1 There was a certain man in Caesarea called Cornelius, a centurion of the band called the Italian band, 2 A devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway. 3 He saw in a vision evidently about the ninth hour of the day an angel of God coming in to him, and saying unto him, Cornelius. #AngelofGod 
+1 There was a certain man in Caesarea called Cornelius, a centurion of the band called the Italian band, 2 A devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway. 3 He saw in a vision evidently about the ninth hour of the day an angel of God coming in to him, and saying unto him, Cornelius. 
 
 4 And when he looked on him, he was afraid, and said, What is it, Lord? 
 

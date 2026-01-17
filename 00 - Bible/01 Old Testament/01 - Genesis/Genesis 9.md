@@ -2,7 +2,7 @@
 
 1 And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth. 2 And the fear of you and the dread of you shall be upon every beast of the earth, and upon every fowl of the air, upon all that moveth upon the earth, and upon all the fishes of the sea; into your hand are they delivered. 3 Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things. 4 But flesh with the life thereof, which is the blood thereof, shall ye not eat. 5 And surely your blood of your lives will I require; at the hand of every beast will I require it, and at the hand of man; at the hand of every man's brother will I require the life of man.
 
-   6 Whoso sheddeth man's blood, by man shall his blood be shed: for in the image of God made he man. 7 And you, be ye fruitful, and multiply; bring forth abundantly in the earth, and multiply therein. ^d5979c
+   6 Whoso sheddeth man's blood, by man shall his blood be shed: for in the image of God made he man. 7 And you, be ye fruitful, and multiply; bring forth abundantly in the earth, and multiply therein.
 
 8 And God spake unto Noah, and to his sons with him, saying, 9 And I, behold, I establish my covenant with you, and with your seed after you; 10 And with every living creature that is with you, of the fowl, of the cattle, and of every beast of the earth with you; from all that go out of the ark, to every beast of the earth. 11 And I will establish my covenant with you, neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth.
 

@@ -1,0 +1,65 @@
+model:
+  version: 1
+  kind: Table
+  columns: []
+pluginVersion: 1.0.0
+views:
+  - type: table
+    name: All Resources
+    filters:
+      and:
+        - file.tags.containsAny("#resource/article", "#resource/book", "#resource/pdf")
+        - '!file.inFolder("00 - Templates")'
+    order:
+      - Status
+      - file.name
+      - Author
+      - Started
+      - Finished
+      - Rating
+      - file.tags
+    sort:
+      - property: Status
+        direction: DESC
+    columnSize:
+      note.Status: 77
+      note.Rating: 159
+  - type: table
+    name: Resources by Type
+    filters:
+      and:
+        - file.tags.containsAny("#resource/article", "#resource/book", "#resource/pdf")
+        - '!file.inFolder("00 - Templates")'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - Status
+      - file.name
+      - Author
+      - Started
+      - Finished
+      - Rating
+    columnSize:
+      note.Status: 77
+  - type: table
+    name: Resources by Status
+    filters:
+      and:
+        - file.tags.containsAny("#resource/article", "#resource/book", "#resource/pdf")
+        - '!file.inFolder("00 - Templates")'
+    groupBy:
+      property: Status
+      direction: ASC
+    order:
+      - Status
+      - file.name
+      - Author
+      - Started
+      - Finished
+      - Rating
+    sort:
+      - property: file.ctime
+        direction: DESC
+    columnSize:
+      note.Status: 77
