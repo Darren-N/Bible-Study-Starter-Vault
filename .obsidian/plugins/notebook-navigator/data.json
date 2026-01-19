@@ -300,7 +300,6 @@
   },
   "fileIcons": {
     "Bible Hub.base": "book-marked",
-    "02 - Resources/Resources Folder - Instructions.md": "info",
     "Resources.base": "library-big"
   },
   "fileColors": {},
@@ -324,7 +323,9 @@
   "tagBackgroundColors": {},
   "tagSortOverrides": {},
   "tagAppearances": {},
-  "navigationSeparators": {},
+  "navigationSeparators": {
+    "section:tags": true
+  },
   "userColors": [
     "#ffffff",
     "#d9d9d9",
@@ -348,7 +349,7 @@
     "#404040"
   ],
   "lastShownVersion": "",
-  "lastAnnouncedRelease": "",
+  "lastAnnouncedRelease": "2.1.2",
   "rootFolderOrder": [],
   "rootTagOrder": []
 }

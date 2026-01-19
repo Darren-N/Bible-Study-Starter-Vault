@@ -1,7 +1,7 @@
 {
   "lastVersion": "3.2.7",
   "aestheticStyle": "default",
-  "positionStyle": "following",
+  "positionStyle": "top",
   "menuCommands": [
     {
       "id": "editing-toolbar:editor-undo",
@@ -394,8 +394,8 @@
   "fixedCommands": [],
   "mobileCommands": [],
   "enableMultipleConfig": false,
-  "enableTopToolbar": false,
-  "enableFollowingToolbar": true,
+  "enableTopToolbar": true,
+  "enableFollowingToolbar": false,
   "enableFixedToolbar": false,
   "appendMethod": "workspace",
   "shouldShowMenuOnSelect": false,

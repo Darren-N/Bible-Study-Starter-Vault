@@ -4,23 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "99cf01be2ea4d173",
+        "id": "8246c5724580bece",
         "type": "tabs",
         "children": [
           {
-            "id": "089e4828f6c49d14",
+            "id": "073cdbde7977c6f1",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Resources.base",
-                "viewName": "All Resources"
+                "file": "03 - Resources/Faith, Works, and Assurance.md",
+                "mode": "preview",
+                "source": true
               },
-              "icon": "lucide-table",
-              "title": "Resources"
+              "icon": "lucide-file",
+              "title": "Faith, Works, and Assurance"
+            }
+          },
+          {
+            "id": "fd47f9a927fe19de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Notebook/Here's another.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Here's another"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -90,40 +106,34 @@
       }
     ],
     "direction": "horizontal",
-    "width": 550.5
+    "width": 593
   },
   "right": {
     "id": "9d9ba456c9318cac",
     "type": "split",
     "children": [
       {
-        "id": "f1f5fae2108754b9",
+        "id": "6233f42e2f711c5d",
         "type": "tabs",
-        "dimension": 53.22924059616749,
+        "dimension": 50,
         "children": [
           {
-            "id": "3b361187316fd021",
+            "id": "6dd2f56cfbf9aa84",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 - Pages/Home.md",
-                "mode": "preview",
-                "source": true
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Home"
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
-            "id": "cc64d91095129f46",
+            "id": "8646be8b8cc7da81",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Resources.base",
+                "file": "01 - Notebook/Here's another.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,25 +143,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Resources"
+              "title": "Backlinks for Here's another"
             }
           },
           {
-            "id": "def44954c9b062e6",
+            "id": "5d3e5ab7d20795a8",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Resources.base",
+                "file": "01 - Notebook/Here's another.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Resources"
+              "title": "Outgoing links from Here's another"
             }
           },
           {
-            "id": "d1ef921625cd7694",
+            "id": "5dac14bf762183ed",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -166,7 +176,7 @@
             }
           },
           {
-            "id": "799ebfcd43e1ac04",
+            "id": "1948a02e8f36c546",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -180,34 +190,34 @@
             }
           },
           {
-            "id": "e4a2bd203cdf1eee",
+            "id": "9ea6422b3e54e180",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Resources.base",
+                "file": "01 - Notebook/Here's another.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Resources"
+              "title": "Outline of Here's another"
             }
           }
         ]
       },
       {
-        "id": "f36e1bc1d194f762",
+        "id": "b0e5bfe32baa5a7a",
         "type": "tabs",
-        "dimension": 20.581973030518096,
+        "dimension": 50,
         "children": [
           {
-            "id": "d0e583ddd47ba6a9",
+            "id": "6889904986808787",
             "type": "leaf",
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Resources.base",
+                "file": "01 - Notebook/Here's another.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -222,54 +232,37 @@
                   "colorGroups": [],
                   "collapse-display": true,
                   "showArrow": false,
-                  "textFadeMultiplier": -0.5,
-                  "nodeSizeMultiplier": 0.686979166666667,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
                   "lineSizeMultiplier": 1,
                   "collapse-forces": true,
-                  "centerStrength": 0.739583333333333,
-                  "repelStrength": 7.5,
-                  "linkStrength": 0.65625,
-                  "linkDistance": 187,
-                  "scale": 0.3628873693012117,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Resources"
-            }
-          }
-        ]
-      },
-      {
-        "id": "c40ad20723af6539",
-        "type": "tabs",
-        "dimension": 26.18878637331441,
-        "children": [
-          {
-            "id": "3e0d70f2ca6aff90",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "title": "Graph of Here's another"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 333.5
+    "width": 312
   },
   "left-ribbon": {
     "hiddenItems": {
-      "homepage:Open homepage": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "templater-obsidian:Templater": false,
+      "homepage:Open homepage": false,
       "notebook-navigator:Notebook Navigator": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
@@ -278,39 +271,45 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "089e4828f6c49d14",
+  "active": "fd47f9a927fe19de",
   "lastOpenFiles": [
-    "00 - Pages/Home.md",
-    "01 - Notebook/04 - Bespoke Notes/2025-12-21 - Devotional.md",
-    "00 - Templates/New Author.md",
-    "02 - Resources/02 - Books/On the Incarnation.md",
-    "00 - Templates/New Book.md",
-    "02 - Resources/02 - Books.md",
-    "00 - Templates/New Bespoke Note.md",
-    "00 - Templates/New Chapter Study.md",
-    "00 - Templates/New Notecard.md",
-    "00 - Templates/New PDF.md",
-    "01 - Notebook/01 - Journal/2026-01-16.md",
-    "Resources.base",
+    "01 - Notebook/Note about a thing.md",
+    "01 - Notebook/Here's another.md",
+    "03 - Resources/The Great Divorce.md",
+    "03 - Resources/G.K. Chesterton.md",
     "Bible Hub.base",
-    "Vault Tour.canvas",
-    "01 - Notebook/02 - Chapter Studies/Proverbs 25 - Study.md",
-    "01 - Notebook/04 - Bespoke Notes",
+    "03 - Resources/Faith, Works, and Assurance.md",
+    "03 - Resources/Grace and Truth.md",
+    "03 - Resources/On the Incarnation.md",
+    "03 - Resources/C.S. Lewis.md",
+    "Resources.base",
+    "03 - Resources/This is a book.md",
+    "Untitled.md",
+    "Dominion.md",
+    "00 - Templates/New Resource.md",
+    "03 - Resources/The Weight of Glory.md",
+    "03 - Resources/Blah.md",
+    "00 - Pages/Home.md",
+    "03 - Resources/blah.md",
+    "03 - Resources/book.md",
+    "03 - Resources/Orthodoxy.md",
+    "03 - Resources/Dominion.md",
+    "00 - Templates/New Notecard.md",
+    "01 - Notebook/03 - Notecards/This is a note.md",
     "01 - Notebook/03 - Notecards",
-    "00 - Bible/01 Old Testament/01 - Genesis/Genesis 27.md",
+    "00 - Templates/New PDF.md",
+    "03 - Resources/Resources Folder - Instructions.md",
+    "02 - Resources/Untitled.md",
+    "00 - Templates/New Author.md",
+    "00 - Templates/Daily Note Template.md",
+    "02 - Journal",
+    "Vault Tour.canvas",
+    "01 - Notebook/04 - Bespoke Notes",
     "01 - Notebook/02 - Chapter Studies",
-    "01 - Notebook/01 - Journal/2026-01-15.md",
-    "02 - Resources/01 - Articles/Faith, Works, and Assurance.md",
-    "02 - Resources/03 - PDFs/Grace and Truth.md",
     "00 - Attachments/Grace and Truth vs. Grace or Truth.pdf",
-    "02 - Resources/04 - Authors/C.S. Lewis.md",
-    "00 - Bible/02 New Testament/11 - Philippians/Philippians 4.md",
-    "00 - Bible/02 New Testament/01 - Matthew/Matthew 3.md",
-    "sand.md",
     "00 - Pages",
     "04 - Resources/04 - Authors",
     "04 - Resources",
-    "02 - Resources/02 - Books/The Great Divorce.md",
     "00 - Attachments/Pasted image 20260115215212.png",
     "00 - Attachments/Pasted image 20260115215226.png",
     "00 - Attachments/Pasted image 20260115215343.png",
@@ -318,12 +317,6 @@
     "00 - Attachments/Pasted image 20260115215209.png",
     "00 - Attachments/Pasted image 20260115215133.png",
     "00 - Attachments/Pasted image 20260115214246.png",
-    "00 - Attachments/Pasted image 20260115214115.png",
-    "00 - Attachments/Grace and Truth vs. Grace or Truth 1.pdf",
-    "00 - Templates/Daily Note Template.md",
-    "00 - Bible/02 New Testament/12 - Colossians/Colossians 1.md",
-    "02 - Resources/04 - Authors/G.K. Chesterton.md",
-    "2026-01-16.md",
-    "02 - Resources/02 - Books/Orthodoxy.md"
+    "00 - Attachments/Pasted image 20260115214115.png"
   ]
 }

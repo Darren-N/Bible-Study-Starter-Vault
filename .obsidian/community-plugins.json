@@ -1,6 +1,4 @@
 [
-  "calendar",
-  "obsidian-minimal-settings",
   "templater-obsidian",
   "editing-toolbar",
   "homepage",
@@ -9,5 +7,6 @@
   "buttons",
   "pdf-plus",
   "obsidian-style-settings",
-  "omnisearch"
+  "omnisearch",
+  "calendar"
 ]

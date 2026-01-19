@@ -7,16 +7,16 @@
       ""
     ]
   ],
-  "trigger_on_file_creation": true,
+  "trigger_on_file_creation": false,
   "auto_jump_to_cursor": false,
   "enable_system_commands": false,
   "shell_path": "",
   "user_scripts_folder": "",
-  "enable_folder_templates": false,
+  "enable_folder_templates": true,
   "folder_templates": [
     {
-      "folder": "02 - Resources/02 - Books",
-      "template": "00 - Templates/New Book.md"
+      "folder": "/",
+      "template": "00 - Templates/New Notecard.md"
     }
   ],
   "enable_file_templates": false,

@@ -8,8 +8,9 @@ views:
     name: All Resources
     filters:
       and:
-        - file.tags.containsAny("#resource/article", "#resource/book", "#resource/pdf")
         - '!file.inFolder("00 - Templates")'
+        - file.folder == "03 - Resources"
+        - '!file.tags.contains("resource/author")'
     order:
       - Status
       - file.name
